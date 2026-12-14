@@ -40,8 +40,8 @@ VALUES
        ((SELECT id_livro FROM dim_livros WHERE titulo = 'Estrela Escura em brasas, neve caindo em cinzas'), '2026-06-22', '2026-07-02', 'Digital', 'Emprestado', 'Sim', 4.0, NULL, 'Lido'),
        ((SELECT id_livro FROM dim_livros WHERE titulo = 'Novos começos em Wildflower Lock'), '2026-07-27', '2026-08-30', 'Digital', 'Kindle+', 'Não', 4.5, NULL, 'Lido'),
        ((SELECT id_livro FROM dim_livros WHERE titulo = 'Traduzindo dados: como transformar números em decisões'), '2026-08-26', NULL, 'Digital', 'Cortesia', 'Sim', 3, NULL, 'Lendo'),
-       ((SELECT id_livro FROM dim_livros WHERE titulo = 'Café e Bolo em Wildflower Lock'), '2026-09-03','2026-09-13','Digital','Kindle+', 'Sim', 4.8, NULL ,'Lido'),
-       ((SELECT id_livro FROM dim_livros WHERE titulo = 'Céus Azuis sobre Wildflower Lock'), '2026-09-15', '2026-09-24', 'Digital', 'Kindle+', 'Sim', 4.0, NULL, 'Lido');
+       ((SELECT id_livro FROM dim_livros WHERE titulo = 'Café e Bolo em Wildflower Lock'), '2026-09-03','2026-09-13','Digital','Kindle+', 'Não', 4.8, NULL ,'Lido'),
+       ((SELECT id_livro FROM dim_livros WHERE titulo = 'Céus Azuis sobre Wildflower Lock'), '2026-09-15', '2026-09-24', 'Digital', 'Kindle+', 'Não', 4.0, NULL, 'Lido');
 
 -- ==============================================
 -- Atualização de dados na tabela livro_categoria 
@@ -87,3 +87,28 @@ VALUES
        ((SELECT id_livro FROM dim_livros WHERE titulo = 'Amor para Sempre em Wildflower Lock'), '2026-09-28', '2026-10-14', 'Digital', 'Kindle+', 'Não', 3.5, NULL, 'Lido'),
        ((SELECT id_livro FROM dim_livros WHERE titulo = 'Sem medo de rejeição: Como superei o medo de ouvir um não e me tornei mais confiante'), '2026-10-31', NULL, 'Físico', 'Presente', 'Sim', 4.5, NULL, 'Lendo'),
        ((SELECT id_livro FROM dim_livros WHERE titulo = 'Queria morrer, mas no céu (ainda) não tem tteokbokki'), '2026-11-01', NULL, 'Digital', 'Kindle+', 'Sim', 4.0, NULL, 'Lendo');
+
+-- ===============================================
+-- Inclusão de dados do dia 14/12
+
+-- Atualização do livro: Queria morrer, mas no céu (ainda) não tem tteokbokki
+UPDATE fato_leituras
+SET 
+    data_fim = '2026-11-27',
+    status_leitura = 'Lido'
+WHERE 
+    id_livro = (SELECT id_livro FROM dim_livros WHERE titulo = 'Queria morrer, mas no céu (ainda) não tem tteokbokki')
+    AND status_leitura = 'Lendo';
+
+-- Atualização do livro: Sem medo de rejeição
+UPDATE fato_leituras
+SET 
+    data_fim = '2026-12-14', 
+    status_leitura = 'Lido'
+WHERE 
+    id_livro = (SELECT id_livro FROM dim_livros WHERE titulo = 'Sem medo de rejeição: Como superei o medo de ouvir um não e me tornei mais confiante')
+    AND status_leitura = 'Lendo';
+
+-- Cadastro de novo pagamento da assinatura Kindle+ referente ao mês de dezembro de 2026
+INSERT INTO fato_assinatura (servico, valor_mensal, mes_referencia)
+VALUES ('Kindle+', 24.90, '2026-12-04');

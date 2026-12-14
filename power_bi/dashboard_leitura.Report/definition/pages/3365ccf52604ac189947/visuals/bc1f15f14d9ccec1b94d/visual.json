@@ -4,10 +4,10 @@
   "position": {
     "x": 393.216,
     "y": 41.704727272727276,
-    "z": 3000,
+    "z": 2000,
     "height": 198.59393939393939,
     "width": 248.24242424242425,
-    "tabOrder": 4000
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "kpi",
@@ -38,14 +38,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_calendario"
+                      "Entity": "book_analytics fato_leituras"
                     }
                   },
-                  "Property": "Date"
+                  "Property": "id_livro"
                 }
               },
-              "queryRef": "dim_calendario.Date",
-              "nativeQueryRef": "Date"
+              "queryRef": "book_analytics fato_leituras.id_livro",
+              "nativeQueryRef": "id_livro"
             }
           ]
         }
@@ -98,6 +98,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "status": [
+        {
+          "properties": {
+            "direction": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Positive'"
                 }
               }
             }
@@ -425,37 +438,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "45adee95eacd7f137dcc",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total de Categorias"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "0360a72a5238efa6d6d2",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_calendario"
-              }
-            },
-            "Property": "Date"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

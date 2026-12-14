@@ -60,7 +60,7 @@
             "gridlineShow": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             }
@@ -554,6 +554,34 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "60325af8e05433c66f88",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "AnoMes"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "59df7c952cf71f1a64ed",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Kindle+ Concluidos"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

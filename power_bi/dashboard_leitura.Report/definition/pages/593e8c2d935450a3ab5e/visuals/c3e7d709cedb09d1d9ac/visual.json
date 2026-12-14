@@ -47,7 +47,8 @@
                 }
               },
               "queryRef": "book_analytics fato_leituras.origem_acesso",
-              "nativeQueryRef": "origem_acesso"
+              "nativeQueryRef": "Origem de Acesso",
+              "displayName": "Origem de Acesso"
             }
           ]
         },
@@ -65,7 +66,8 @@
                 }
               },
               "queryRef": "medidas.Livros Concluidos",
-              "nativeQueryRef": "Livros Concluidos"
+              "nativeQueryRef": "Livros Concluídos",
+              "displayName": "Livros Concluídos"
             }
           ]
         }
@@ -343,6 +345,74 @@
                     "Right": {
                       "Literal": {
                         "Value": "'Emprestado'"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.1
+                    }
+                  }
+                }
+              }
+            },
+            "fillTransparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "borderShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "borderColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.5
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "book_analytics fato_leituras"
+                          }
+                        },
+                        "Property": "origem_acesso"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Presente'"
                       }
                     }
                   }
@@ -765,5 +835,51 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "124a998eff932e472a0f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "Ano"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "08e64d326b03684c35f2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics fato_leituras"
+              }
+            },
+            "Property": "origem_acesso"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "0f15735847b2f19c8a9b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Concluidos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

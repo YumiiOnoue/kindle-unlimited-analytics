@@ -4,10 +4,10 @@
   "position": {
     "x": 1001,
     "y": 700,
-    "z": 8001,
+    "z": 8000,
     "height": 353,
     "width": 883,
-    "tabOrder": 8001
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "lineChart",
@@ -507,6 +507,19 @@
                 }
               }
             ]
+          }
+        }
+      ],
+      "zoom": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]

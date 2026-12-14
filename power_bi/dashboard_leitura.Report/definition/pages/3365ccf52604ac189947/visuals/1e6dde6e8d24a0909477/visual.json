@@ -7,7 +7,7 @@
     "z": 2000,
     "height": 274.05963636363634,
     "width": 293.9190303030303,
-    "tabOrder": 9008
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -57,7 +57,7 @@
             "singleSelect": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },

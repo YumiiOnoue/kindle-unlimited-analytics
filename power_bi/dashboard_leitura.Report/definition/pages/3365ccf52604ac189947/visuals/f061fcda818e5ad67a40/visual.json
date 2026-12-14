@@ -4,10 +4,10 @@
   "position": {
     "x": 695.07878787878792,
     "y": 41.704727272727276,
-    "z": 7000,
+    "z": 6000,
     "height": 198.59393939393939,
     "width": 248.24242424242425,
-    "tabOrder": 7000
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "kpi",
@@ -38,14 +38,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_calendario"
+                      "Entity": "book_analytics fato_leituras"
                     }
                   },
-                  "Property": "Date"
+                  "Property": "id_livro"
                 }
               },
-              "queryRef": "dim_calendario.Date",
-              "nativeQueryRef": "Date"
+              "queryRef": "book_analytics fato_leituras.id_livro",
+              "nativeQueryRef": "id_livro"
             }
           ]
         }
@@ -425,37 +425,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "361b01cb2d7940b12284",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total Autores Lidos"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "6bb7f631f8c8f5f83a8b",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_calendario"
-              }
-            },
-            "Property": "Date"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

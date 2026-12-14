@@ -4,10 +4,10 @@
   "position": {
     "x": 1428.3715372080389,
     "y": 663.64925894312091,
-    "z": 4000,
+    "z": 3000,
     "height": 389.03577248389848,
     "width": 472.94544890199421,
-    "tabOrder": 5000
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -578,6 +578,20 @@
             }
           ]
         }
+      },
+      {
+        "name": "b0d8bab21739d603efe5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics dim_livros"
+              }
+            },
+            "Property": "autor"
+          }
+        },
+        "type": "Categorical"
       }
     ]
   }

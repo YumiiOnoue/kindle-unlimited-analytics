@@ -4,10 +4,10 @@
   "position": {
     "x": 890.02946750542753,
     "y": 260.45840649171924,
-    "z": 5000,
+    "z": 4000,
     "height": 379.02529302899444,
     "width": 518.97309353200774,
-    "tabOrder": 6000
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "barChart",
@@ -805,62 +805,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "72e4592335a7c4584dc0",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Livros Concluidos"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "0b0b205e2622a769798f",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "% Descoberta Categoria"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "104c4142ddd88bd9e288",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Livros Intencao Previa"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "541df4b14106ec8cfb7e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Livros Descoberta"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

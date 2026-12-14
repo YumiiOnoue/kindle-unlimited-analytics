@@ -7,7 +7,7 @@
     "z": 1000,
     "height": 377.08157357756369,
     "width": 472.32382669767,
-    "tabOrder": 3000
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -46,7 +46,8 @@
                 }
               },
               "queryRef": "medidas.Tempo Medio Leitura (Dias)",
-              "nativeQueryRef": "Tempo Medio Leitura (Dias)"
+              "nativeQueryRef": "Tempo Médio Leitura (Dias)",
+              "displayName": "Tempo Médio Leitura (Dias)"
             }
           ]
         }

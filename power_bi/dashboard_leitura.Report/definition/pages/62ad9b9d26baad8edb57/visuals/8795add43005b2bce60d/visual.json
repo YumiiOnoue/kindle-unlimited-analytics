@@ -4,10 +4,10 @@
   "position": {
     "x": 364.244277178552,
     "y": 293.6838674633351,
-    "z": 8000,
+    "z": 7000,
     "height": 375.6865057810196,
     "width": 617.88034453325054,
-    "tabOrder": 8000
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -275,6 +275,47 @@
                     "Right": {
                       "Literal": {
                         "Value": "'Cortesia'"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2E473B'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "book_analytics fato_leituras"
+                          }
+                        },
+                        "Property": "origem_acesso"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Presente'"
                       }
                     }
                   }

@@ -57,7 +57,7 @@
             "singleSelect": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -417,7 +417,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "62bf7e8cf93cdaaf7385",
+        "name": "da9a84a50fd432543d3b",
         "field": {
           "Column": {
             "Expression": {

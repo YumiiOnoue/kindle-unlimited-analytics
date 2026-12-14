@@ -7,7 +7,7 @@
     "z": 2000,
     "height": 274.05963636363634,
     "width": 293.9190303030303,
-    "tabOrder": 8009
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -57,7 +57,7 @@
             "singleSelect": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -413,5 +413,23 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "63ff248654cddae0ca4a"
+  "parentGroupName": "63ff248654cddae0ca4a",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "92c9e94c9bf0dbdef862",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics fato_leituras"
+              }
+            },
+            "Property": "origem_acesso"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
 }

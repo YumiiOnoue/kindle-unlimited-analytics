@@ -4,10 +4,10 @@
   "position": {
     "x": 1604.6390303030303,
     "y": 37.732848484848482,
-    "z": 9001,
+    "z": 9000,
     "height": 198.59393939393939,
     "width": 248.24242424242425,
-    "tabOrder": 9001
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "kpi",
@@ -429,21 +429,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "de1652e2a8c248a7e81a",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "book_analytics fato_leituras"
-              }
-            },
-            "Property": "data_fim"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "44fac05462c8bb707645",
+        "name": "bf084387dfeef2b08a29",
         "field": {
           "Measure": {
             "Expression": {
@@ -455,6 +441,20 @@
           }
         },
         "type": "Advanced"
+      },
+      {
+        "name": "ad811fb6371eae5a6297",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics fato_leituras"
+              }
+            },
+            "Property": "data_fim"
+          }
+        },
+        "type": "Categorical"
       }
     ]
   }

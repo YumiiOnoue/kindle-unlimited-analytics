@@ -4,10 +4,10 @@
   "position": {
     "x": 369.38472727272728,
     "y": 282.00339393939396,
-    "z": 6000,
+    "z": 5000,
     "height": 389.24412121212123,
     "width": 897.64460606060607,
-    "tabOrder": 6000
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "lineChart",
@@ -30,7 +30,8 @@
               "nativeQueryRef": "AnoMes",
               "active": true
             }
-          ]
+          ],
+          "showAll": true
         },
         "Y": {
           "projections": [
@@ -681,5 +682,51 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "0700c544ab0ae1e64fff",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "AnoMes"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "6772b83eb01f5e5e7442",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Valor Referencia Acumulado Kindle+"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "17c336ba2a1a9c6f0d9c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Investimento Acumulado Kindle+"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

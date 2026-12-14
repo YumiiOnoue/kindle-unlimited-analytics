@@ -82,7 +82,7 @@
             "singleSelect": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -597,5 +597,23 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "1b4561f3be04052d4650"
+  "parentGroupName": "1b4561f3be04052d4650",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f355d5aa7292b747331e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "Ano"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
 }

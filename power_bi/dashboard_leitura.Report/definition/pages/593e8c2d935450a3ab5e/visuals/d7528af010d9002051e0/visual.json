@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "d7528af010d9002051e0",
   "position": {
-    "x": 727.32764616541988,
-    "y": 47.093156945962441,
+    "x": 417.59238166371017,
+    "y": 50.478199981327606,
     "z": 0,
     "height": 200.58196476984003,
     "width": 249.41931271380108,
@@ -23,11 +23,11 @@
                       "Entity": "Medidas"
                     }
                   },
-                  "Property": "Livros Kindle+ Concluidos"
+                  "Property": "Livros Concluidos"
                 }
               },
-              "queryRef": "medidas.Livros KU Concluidos",
-              "nativeQueryRef": "Livros Kindle+ Concluidos"
+              "queryRef": "Medidas.Livros Concluidos",
+              "nativeQueryRef": "Livros Concluidos"
             }
           ]
         },
@@ -154,7 +154,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Livros Concluídos no Kindle+'"
+                  "Value": "'Total de Livros Concluídos '"
                 }
               }
             },
@@ -443,21 +443,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "3ade90e9bd6a99541d15",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Livros Kindle+ Concluidos"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "8e8144a894d161b988a8",
+        "name": "f22deabf3a97981341cf",
         "field": {
           "Column": {
             "Expression": {
@@ -469,6 +455,20 @@
           }
         },
         "type": "Categorical"
+      },
+      {
+        "name": "06060209b5782d8117cf",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Concluidos"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

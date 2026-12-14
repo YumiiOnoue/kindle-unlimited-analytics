@@ -317,9 +317,10 @@ table Medidas
 			        'dim_calendario'[Date] <= MAX('dim_calendario'[Date])
 			    )
 			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
 		lineageTag: de01fbda-da7a-4c3e-8d62-9b8b1552b5a0
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
 	measure 'Investimento Acumulado Kindle+' =
 			
@@ -330,9 +331,10 @@ table Medidas
 			        'dim_calendario'[Date] <= MAX('dim_calendario'[Date])
 			    )
 			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
 		lineageTag: cc875818-7a7d-420e-8967-49b731e404a6
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
 	measure 'Custo Total Compras Lidos' =
 			
@@ -540,7 +542,5 @@ table Medidas
 
 	annotation PBI_Id = 70a530fcc6684ecebf0a2843e83dc9fe
 
-	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":null}
-
-	annotation 277cc1b9-af89-4597-8e15-cacc25c0886b = Para usar caracteres especiais em um nome de tabela calculado, feche o nome completo com colchetes ( [] ) e adicione ] a quaisquer colchetes de fechamento no nome.
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
 

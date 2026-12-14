@@ -7,7 +7,7 @@
     "z": 3000,
     "height": 210.50957575757576,
     "width": 327.68,
-    "tabOrder": 8006
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -82,7 +82,7 @@
             "singleSelect": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -597,5 +597,23 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "c0d72df418591d5b4f96"
+  "parentGroupName": "c0d72df418591d5b4f96",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "7c0fd4ec769f3c7ff123",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "Ano"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
 }

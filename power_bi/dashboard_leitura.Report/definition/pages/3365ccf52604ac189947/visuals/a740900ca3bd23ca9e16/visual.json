@@ -4,10 +4,10 @@
   "position": {
     "x": 1002.8993939393939,
     "y": 41.704727272727276,
-    "z": 8000,
+    "z": 7000,
     "height": 198.59393939393939,
     "width": 248.24242424242425,
-    "tabOrder": 8000
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "kpi",
@@ -425,37 +425,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "e099ff08bfc60b3ecdfe",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "Total Editoras"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2c920974a8ac20178975",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_calendario"
-              }
-            },
-            "Property": "Date"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

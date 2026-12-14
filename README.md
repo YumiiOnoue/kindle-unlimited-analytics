@@ -5,7 +5,6 @@ Projeto de análise de dados desenvolvido para avaliar se a assinatura Kindle+ v
 
 A partir de dados pessoais de leitura e do histórico de pagamentos da assinatura, o projeto combina **SQL, modelagem de dados, DAX e visualização de dados** para transformar registros de leitura em informações que apoiam decisões de consumo.
 
----
 
 ## 1. Contexto e objetivo
 

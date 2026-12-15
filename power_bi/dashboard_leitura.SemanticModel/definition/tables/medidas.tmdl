@@ -34,19 +34,25 @@ table Medidas
 
 	measure 'Tempo Medio Leitura (Dias)' = ```
 			
-			AVERAGEX(
-			    FILTER(
-			        'book_analytics fato_leituras',
-			        'book_analytics fato_leituras'[status_leitura] = "Lido"
-			            && NOT ISBLANK('book_analytics fato_leituras'[data_inicio])
-			            && NOT ISBLANK('book_analytics fato_leituras'[data_fim])
-			            && 'book_analytics fato_leituras'[data_fim] >= 'book_analytics fato_leituras'[data_inicio]
+			CALCULATE(
+			    AVERAGEX(
+			        FILTER(
+			            'book_analytics fato_leituras',
+			            'book_analytics fato_leituras'[status_leitura] = "Lido"
+			                && NOT ISBLANK('book_analytics fato_leituras'[data_inicio])
+			                && NOT ISBLANK('book_analytics fato_leituras'[data_fim])
+			                && 'book_analytics fato_leituras'[data_fim]
+			                    >= 'book_analytics fato_leituras'[data_inicio]
+			        ),
+			        DATEDIFF(
+			            'book_analytics fato_leituras'[data_inicio],
+			            'book_analytics fato_leituras'[data_fim],
+			            DAY
+			        ) + 1
 			    ),
-			    DATEDIFF(
-			        'book_analytics fato_leituras'[data_inicio],
-			        'book_analytics fato_leituras'[data_fim],
-			        DAY
-			    ) + 1
+			    REMOVEFILTERS(
+			        'book_analytics fato_leituras'[data_fim]
+			    )
 			)
 			
 			```
@@ -142,18 +148,42 @@ table Medidas
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Nota Media' = ```
+	measure 'Avaliação Média' =
 			
-			AVERAGE('book_analytics fato_leituras'[nota])
-			
-			```
-		formatString: 0.00
+			VAR LivrosLidos =
+			    CALCULATETABLE(
+			        VALUES('book_analytics fato_leituras'[id_livro]),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[id_livro]
+			        ),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[data_fim]
+			        ),
+			        'book_analytics fato_leituras'[status_leitura] = "Lido"
+			    )
+			RETURN
+			    CALCULATE(
+			        AVERAGE('book_analytics fato_leituras'[nota]),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[id_livro]
+			        ),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[data_fim]
+			        ),
+			        'book_analytics fato_leituras'[status_leitura] = "Lido",
+			        TREATAS(
+			            LivrosLidos,
+			            'book_analytics fato_leituras'[id_livro]
+			        )
+			    )
 		lineageTag: 03c1d04c-2353-4231-832f-877a72020aab
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Nota Media Livros Concluidos' = ```
 			
 			CALCULATE(
-			    [Nota Media],
+			    [Avaliação Média],
 			    'book_analytics fato_leituras'[status_leitura] = "Lido",
 			    NOT ISBLANK('book_analytics fato_leituras'[data_fim])
 			)
@@ -207,7 +237,17 @@ table Medidas
 	measure 'Total de Páginas Lidas' =
 			
 			CALCULATE(
-			    SUM('book_analytics dim_livros'[numero_paginas]),
+			    SUMX(
+			        'book_analytics fato_leituras',
+			        LOOKUPVALUE(
+			            'book_analytics dim_livros'[numero_paginas],
+			            'book_analytics dim_livros'[id_livro],
+			            'book_analytics fato_leituras'[id_livro]
+			        )
+			    ),
+			    REMOVEFILTERS(
+			        'book_analytics fato_leituras'[data_fim]
+			    ),
 			    'book_analytics fato_leituras'[status_leitura] = "Lido"
 			)
 		formatString: #,0
@@ -281,7 +321,7 @@ table Medidas
 	measure 'Nota Media outras origens' =
 			
 			CALCULATE(
-			    [Nota Media],
+			    [Avaliação Média],
 			    'book_analytics fato_leituras'[origem_acesso] <> "Kindle+"
 			)
 		lineageTag: 9592b3fd-b425-42c0-a688-e5c94f51de4d
@@ -409,7 +449,29 @@ table Medidas
 
 	measure 'Total de Categorias' =
 			
-			COUNTROWS('book_analytics dim_categoria')
+			VAR LivrosLidos =
+			    CALCULATETABLE(
+			        VALUES('book_analytics fato_leituras'[id_livro]),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[data_fim]
+			        ),
+			        'book_analytics fato_leituras'[status_leitura] = "Lido"
+			    )
+			VAR CategoriasLidas =
+			    CALCULATETABLE(
+			        VALUES('book_analytics livro_categoria'[id_categoria]),
+			        TREATAS(
+			            LivrosLidos,
+			            'book_analytics livro_categoria'[id_livro]
+			        )
+			    )
+			RETURN
+			    COUNTROWS(
+			        FILTER(
+			            CategoriasLidas,
+			            NOT ISBLANK('book_analytics livro_categoria'[id_categoria])
+			        )
+			    )
 		formatString: 0
 		lineageTag: 954ab153-a785-4461-beb9-aaccec6b093d
 
@@ -425,7 +487,7 @@ table Medidas
 	measure 'Nota Media Kindle+' =
 			
 			CALCULATE(
-			    [Nota Media],
+			    [Avaliação Média],
 			    'book_analytics fato_leituras'[origem_acesso] = "Kindle+"
 			)
 		lineageTag: 60e1fa06-9639-44b3-9c81-8e4d97be5caa
@@ -467,21 +529,51 @@ table Medidas
 			)
 		lineageTag: 668948c9-a5c7-4126-a902-42f32f8c61d1
 
-	measure 'Total Autores Lidos' =
+	measure 'Total de Autores Lidos' =
 			
-			CALCULATE(
-			    DISTINCTCOUNT('book_analytics dim_livros'[autor]),
-			    'book_analytics fato_leituras'[status_leitura] = "Lido"
-			)
+			VAR LivrosLidos =
+			    CALCULATETABLE(
+			        VALUES('book_analytics fato_leituras'[id_livro]),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[id_livro]
+			        ),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[data_fim]
+			        ),
+			        'book_analytics fato_leituras'[status_leitura] = "Lido"
+			    )
+			RETURN
+			    CALCULATE(
+			        DISTINCTCOUNT('book_analytics dim_livros'[autor]),
+			        TREATAS(
+			            LivrosLidos,
+			            'book_analytics dim_livros'[id_livro]
+			        )
+			    )
 		formatString: 0
 		lineageTag: f4e10b15-58dd-4438-8d80-ba0f7144866a
 
-	measure 'Total Editoras' =
+	measure 'Total de Editoras Lidas' =
 			
-			CALCULATE(
-			    DISTINCTCOUNT('book_analytics dim_livros'[editora]),
-			    'book_analytics fato_leituras'[status_leitura] = "Lido"
-			)
+			VAR LivrosLidos =
+			    CALCULATETABLE(
+			        VALUES('book_analytics fato_leituras'[id_livro]),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[id_livro]
+			        ),
+			        REMOVEFILTERS(
+			            'book_analytics fato_leituras'[data_fim]
+			        ),
+			        'book_analytics fato_leituras'[status_leitura] = "Lido"
+			    )
+			RETURN
+			    CALCULATE(
+			        DISTINCTCOUNT('book_analytics dim_livros'[editora]),
+			        TREATAS(
+			            LivrosLidos,
+			            'book_analytics dim_livros'[id_livro]
+			        )
+			    )
 		formatString: 0
 		lineageTag: ae5a60dc-49b9-48c3-b519-0e246209ec9c
 
@@ -525,6 +617,19 @@ table Medidas
 			    )
 		formatString: 0
 		lineageTag: 3994e7d8-049e-4480-a49f-4764f6dc7b67
+
+	measure 'Páginas do Livro' =
+			
+			VAR LivroAtual =
+			    SELECTEDVALUE('book_analytics fato_leituras'[id_livro])
+			RETURN
+			    LOOKUPVALUE(
+			        'book_analytics dim_livros'[numero_paginas],
+			        'book_analytics dim_livros'[id_livro],
+			        LivroAtual
+			    )
+		formatString: 0
+		lineageTag: 795da716-441b-4ad4-9040-2e98432788e0
 
 	column Column
 		isHidden

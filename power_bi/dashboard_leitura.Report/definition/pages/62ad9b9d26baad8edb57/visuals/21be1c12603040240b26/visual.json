@@ -46,7 +46,8 @@
                 }
               },
               "queryRef": "book_analytics fato_leituras.Motivação Formatada",
-              "nativeQueryRef": "Motivação Formatada"
+              "nativeQueryRef": "Motivação",
+              "displayName": "Motivação"
             }
           ]
         },
@@ -69,7 +70,8 @@
                 }
               },
               "queryRef": "CountNonNull(book_analytics fato_leituras.id_leitura)",
-              "nativeQueryRef": "Contagem de id_leitura"
+              "nativeQueryRef": "Quantidade de Leitura",
+              "displayName": "Quantidade de Leitura"
             }
           ]
         }
@@ -901,5 +903,56 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "3a451360d524ffba1c4a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "Ano"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c0b9ead6ee06e0a6739a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics fato_leituras"
+              }
+            },
+            "Property": "Motivação Formatada"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c53f8c9d163e8e9598b3",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "book_analytics fato_leituras"
+                  }
+                },
+                "Property": "id_leitura"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

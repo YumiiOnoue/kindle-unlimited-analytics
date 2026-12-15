@@ -1304,6 +1304,16 @@ cultureInfo pt-BR
 			            "State": "Generated",
 			            "Weight": 0.99
 			          }
+			        },
+			        {
+			          "Ano/Mês": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ],
 			      "SemanticType": "Time"
@@ -2217,6 +2227,16 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
+			          "Livros Kindle+ Concluídos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
 			          "Kindle+": {
 			            "State": "Suggested",
 			            "Source": {
@@ -2240,6 +2260,16 @@ cultureInfo pt-BR
 			        {
 			          "custo kindle+ por livro concluido": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Custo Kindle+ por Livro Concluído": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -2302,124 +2332,18 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "medida.nota_media": {
+			    "medida.avaliação_média": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Medidas",
-			          "ConceptualProperty": "Nota Media"
+			          "ConceptualProperty": "Avaliação Média"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "nota media": {
+			          "avaliação média": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "media": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "notum television": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "notum radio": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "notum broadcasting": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "television": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "radio": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "broadcasting": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "notum vehicle": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.475
-			          }
-			        },
-			        {
-			          "notum mode": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.475
-			          }
-			        },
-			        {
-			          "notum method": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.475
-			          }
-			        },
-			        {
-			          "notum avenue": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.475
 			          }
 			        }
 			      ]
@@ -3004,74 +2928,74 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "medida.total_autores_lidos": {
+			    "medida.total_de_autores_lidos": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Medidas",
-			          "ConceptualProperty": "Total Autores Lidos"
+			          "ConceptualProperty": "Total de Autores Lidos"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "total autores lidos": {
+			          "total de autores lidos": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "aggregate autore lido": {
+			          "aggregate de autore lido": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.591
+			            "Weight": 0.599
 			          }
 			        },
 			        {
-			          "overall autore lido": {
+			          "overall de autore lido": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.591
+			            "Weight": 0.599
 			          }
 			        }
 			      ]
 			    },
-			    "medida.total_editoras": {
+			    "medida.total_de_editoras_lidas": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Medidas",
-			          "ConceptualProperty": "Total Editoras"
+			          "ConceptualProperty": "Total de Editoras Lidas"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "total editoras": {
+			          "total de editoras lidas": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "aggregate editora": {
+			          "aggregate de editora lida": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.582
+			            "Weight": 0.599
 			          }
 			        },
 			        {
-			          "overall editora": {
+			          "overall de editora lida": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.582
+			            "Weight": 0.599
 			          }
 			        }
 			      ]
@@ -3088,6 +3012,16 @@ cultureInfo pt-BR
 			        {
 			          "motivação formatada": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Motivação": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -3129,55 +3063,41 @@ cultureInfo pt-BR
 			          }
 			        }
 			      ]
-			    }
-			  },
-			  "Relationships": {
-			    "book_analytics_fato_leitura_has_dim_calendario": {
-			      "Binding": {
-			        "ConceptualEntity": "book_analytics fato_leituras"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "book_analytics_fato_leitura": {
-			          "Target": {
-			            "Entity": "book_analytics_fato_leitura"
-			          }
-			        },
-			        "dim_calendario": {
-			          "Target": {
-			            "Entity": "dim_calendario"
-			          }
+			    },
+			    "medida.páginas_do_livro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Páginas do Livro"
 			        }
 			      },
-			      "Phrasings": [
+			      "State": "Generated",
+			      "Terms": [
 			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "book_analytics_fato_leitura"
-			            },
-			            "Object": {
-			              "Role": "dim_calendario"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "book_analytics_fato_leituras_have_dim_calendarios"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_calendario"
-			            },
-			            "Object": {
-			              "Role": "book_analytics_fato_leitura"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_calendarios_have_book_analytics_fato_leituras"
+			          "páginas do livro": {
+			            "State": "Generated"
+			          }
 			        }
 			      ]
 			    },
+			    "consulta.teste_quantidade_de_datas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Consulta",
+			          "ConceptualProperty": "Teste Quantidade de Datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "teste quantidade de datas": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
 			    "book_analytics_fato_leitura_has_book_analytics_dim_livro": {
 			      "Binding": {
 			        "ConceptualEntity": "book_analytics fato_leituras"
@@ -3267,6 +3187,105 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_calendarios_have_book_analytics_fato_assinaturas"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_consulta_teste_quantidade_de_datas": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "consulta.teste_quantidade_de_datas": {
+			          "Target": {
+			            "Entity": "consulta.teste_quantidade_de_datas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "consulta.teste_quantidade_de_datas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_teste_quantidade_de_datas"
+			        }
+			      ]
+			    },
+			    "book_analytics_fato_leitura_has_medida_páginas_do_livro": {
+			      "Binding": {
+			        "ConceptualEntity": "book_analytics fato_leituras"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "book_analytics_fato_leitura": {
+			          "Target": {
+			            "Entity": "book_analytics_fato_leitura"
+			          }
+			        },
+			        "medida.páginas_do_livro": {
+			          "Target": {
+			            "Entity": "medida.páginas_do_livro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "book_analytics_fato_leitura"
+			            },
+			            "Object": {
+			              "Role": "medida.páginas_do_livro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "book_analytics_fato_leituras_have_páginas_do_livro"
+			        }
+			      ]
+			    },
+			    "book_analytics_dim_livro_has_medida_páginas_do_livro": {
+			      "Binding": {
+			        "ConceptualEntity": "book_analytics dim_livros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "book_analytics_dim_livro": {
+			          "Target": {
+			            "Entity": "book_analytics_dim_livro"
+			          }
+			        },
+			        "medida.páginas_do_livro": {
+			          "Target": {
+			            "Entity": "medida.páginas_do_livro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "book_analytics_dim_livro"
+			            },
+			            "Object": {
+			              "Role": "medida.páginas_do_livro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "book_analytics_dim_livros_have_páginas_do_livro"
 			        }
 			      ]
 			    },
@@ -3468,7 +3487,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "book_analytics_dim_livro_has_medida_total_editoras": {
+			    "book_analytics_dim_livro_has_medida_total_de_editoras_lidas": {
 			      "Binding": {
 			        "ConceptualEntity": "book_analytics dim_livros"
 			      },
@@ -3479,9 +3498,9 @@ cultureInfo pt-BR
 			            "Entity": "book_analytics_dim_livro"
 			          }
 			        },
-			        "medida.total_editoras": {
+			        "medida.total_de_editoras_lidas": {
 			          "Target": {
-			            "Entity": "medida.total_editoras"
+			            "Entity": "medida.total_de_editoras_lidas"
 			          }
 			        }
 			      },
@@ -3492,16 +3511,16 @@ cultureInfo pt-BR
 			              "Role": "book_analytics_dim_livro"
 			            },
 			            "Object": {
-			              "Role": "medida.total_editoras"
+			              "Role": "medida.total_de_editoras_lidas"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "book_analytics_dim_livros_have_total_editoras"
+			          "ID": "book_analytics_dim_livros_have_total_de_editoras_lidas"
 			        }
 			      ]
 			    },
-			    "book_analytics_dim_livro_has_medida_total_autores_lidos": {
+			    "book_analytics_dim_livro_has_medida_total_de_autores_lidos": {
 			      "Binding": {
 			        "ConceptualEntity": "book_analytics dim_livros"
 			      },
@@ -3512,9 +3531,9 @@ cultureInfo pt-BR
 			            "Entity": "book_analytics_dim_livro"
 			          }
 			        },
-			        "medida.total_autores_lidos": {
+			        "medida.total_de_autores_lidos": {
 			          "Target": {
-			            "Entity": "medida.total_autores_lidos"
+			            "Entity": "medida.total_de_autores_lidos"
 			          }
 			        }
 			      },
@@ -3525,12 +3544,12 @@ cultureInfo pt-BR
 			              "Role": "book_analytics_dim_livro"
 			            },
 			            "Object": {
-			              "Role": "medida.total_autores_lidos"
+			              "Role": "medida.total_de_autores_lidos"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "book_analytics_dim_livros_have_total_autores_lidos"
+			          "ID": "book_analytics_dim_livros_have_total_de_autores_lidos"
 			        }
 			      ]
 			    },
@@ -3633,15 +3652,15 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "book_analytics_dim_categoria_has_medida_total_de_categorias": {
+			    "book_analytics_livro_categoria_has_medida_total_de_categorias": {
 			      "Binding": {
-			        "ConceptualEntity": "book_analytics dim_categoria"
+			        "ConceptualEntity": "book_analytics livro_categoria"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "book_analytics_dim_categoria": {
+			        "book_analytics_livro_categoria": {
 			          "Target": {
-			            "Entity": "book_analytics_dim_categoria"
+			            "Entity": "book_analytics_livro_categoria"
 			          }
 			        },
 			        "medida.total_de_categorias": {
@@ -3654,7 +3673,7 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "book_analytics_dim_categoria"
+			              "Role": "book_analytics_livro_categoria"
 			            },
 			            "Object": {
 			              "Role": "medida.total_de_categorias"
@@ -3662,7 +3681,7 @@ cultureInfo pt-BR
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "book_analytics_dim_categorias_have_total_de_categorias"
+			          "ID": "book_analytics_livro_categorias_have_total_de_categorias"
 			        }
 			      ]
 			    },
@@ -4557,6 +4576,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "book_analytics_fato_leitura_has_medida_total_de_páginas_lidas": {
+			      "Binding": {
+			        "ConceptualEntity": "book_analytics fato_leituras"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "book_analytics_fato_leitura": {
+			          "Target": {
+			            "Entity": "book_analytics_fato_leitura"
+			          }
+			        },
+			        "medida.total_de_páginas_lidas": {
+			          "Target": {
+			            "Entity": "medida.total_de_páginas_lidas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "book_analytics_fato_leitura"
+			            },
+			            "Object": {
+			              "Role": "medida.total_de_páginas_lidas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "book_analytics_fato_leituras_have_total_de_páginas_lidas"
+			        }
+			      ]
+			    },
 			    "book_analytics_dim_livro_has_medida_total_de_páginas_lidas": {
 			      "Binding": {
 			        "ConceptualEntity": "book_analytics dim_livros"
@@ -4755,7 +4807,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "book_analytics_fato_leitura_has_medida_nota_media": {
+			    "book_analytics_fato_leitura_has_medida_avaliação_média": {
 			      "Binding": {
 			        "ConceptualEntity": "book_analytics fato_leituras"
 			      },
@@ -4766,9 +4818,9 @@ cultureInfo pt-BR
 			            "Entity": "book_analytics_fato_leitura"
 			          }
 			        },
-			        "medida.nota_media": {
+			        "medida.avaliação_média": {
 			          "Target": {
-			            "Entity": "medida.nota_media"
+			            "Entity": "medida.avaliação_média"
 			          }
 			        }
 			      },
@@ -4779,12 +4831,12 @@ cultureInfo pt-BR
 			              "Role": "book_analytics_fato_leitura"
 			            },
 			            "Object": {
-			              "Role": "medida.nota_media"
+			              "Role": "medida.avaliação_média"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "book_analytics_fato_leituras_have_nota_media"
+			          "ID": "book_analytics_fato_leituras_have_avaliação_média"
 			        }
 			      ]
 			    },
@@ -6786,6 +6838,52 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "book_analytics_dim_livros_have_id_livros"
+			        }
+			      ]
+			    },
+			    "book_analytics_fato_leitura_has_dim_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "book_analytics fato_leituras"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "book_analytics_fato_leitura": {
+			          "Target": {
+			            "Entity": "book_analytics_fato_leitura"
+			          }
+			        },
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "book_analytics_fato_leitura"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "book_analytics_fato_leituras_have_dim_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "book_analytics_fato_leitura"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_book_analytics_fato_leituras"
 			        }
 			      ]
 			    },

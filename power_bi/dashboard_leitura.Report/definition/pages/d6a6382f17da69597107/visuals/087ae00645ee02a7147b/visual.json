@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_calendario.AnoMes",
-              "nativeQueryRef": "AnoMes",
-              "active": true
+              "nativeQueryRef": "Ano/Mês",
+              "active": true,
+              "displayName": "Ano/Mês"
             }
           ]
         },
@@ -46,7 +47,8 @@
                 }
               },
               "queryRef": "medidas.Livros KU Concluidos",
-              "nativeQueryRef": "Livros KU Concluidos"
+              "nativeQueryRef": "Livros Kindle+ Concluídos",
+              "displayName": "Livros Kindle+ Concluídos"
             },
             {
               "field": {
@@ -206,6 +208,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
                 }
               }
             }
@@ -696,5 +705,79 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "dfef25c372d5f892be53",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "AnoMes"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "6c6e7e8c5fc3753d378d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Kindle+ Concluidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1a0e11292891827858e6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Valor Referencia Digital Kindle+"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d16879ace9459657659d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Custo Kindle+ por Livro Concluido"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2d1e18c5130864761edc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Custo Total Assinatura"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

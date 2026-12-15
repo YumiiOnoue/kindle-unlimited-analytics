@@ -612,6 +612,20 @@
             }
           ]
         }
+      },
+      {
+        "name": "bb6975735200ab45c94b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Tempo Medio Leitura (Dias)"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

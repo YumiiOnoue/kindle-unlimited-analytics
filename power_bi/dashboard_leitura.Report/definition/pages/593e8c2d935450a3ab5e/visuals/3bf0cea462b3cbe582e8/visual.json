@@ -47,7 +47,8 @@
                 }
               },
               "queryRef": "medidas.Custo KU por Livro Concluido",
-              "nativeQueryRef": "Custo Kindle+ por Livro Concluido"
+              "nativeQueryRef": "Custo Kindle+ por Livro Concluído",
+              "displayName": "Custo Kindle+ por Livro Concluído"
             }
           ]
         }
@@ -74,6 +75,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
                 }
               }
             }
@@ -597,6 +605,34 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "4da6c2944e2022c03658",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "AnoMes"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "9acdf8aca40820700388",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Custo Kindle+ por Livro Concluido"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

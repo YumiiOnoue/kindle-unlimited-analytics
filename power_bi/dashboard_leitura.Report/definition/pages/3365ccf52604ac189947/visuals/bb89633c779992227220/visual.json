@@ -814,6 +814,48 @@
             }
           ]
         }
+      },
+      {
+        "name": "7ef48e006d53a1b1b021",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Concluidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "618e125c5778cbfcdb85",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Kindle+ Concluidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a76f48534b0cae38f832",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Concluidos Outras Origens"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

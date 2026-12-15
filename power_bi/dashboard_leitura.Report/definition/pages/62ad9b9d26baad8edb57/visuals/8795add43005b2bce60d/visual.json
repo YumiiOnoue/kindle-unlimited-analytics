@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "book_analytics fato_leituras.origem_acesso",
-              "nativeQueryRef": "origem_acesso",
-              "active": true
+              "nativeQueryRef": "Origem de Acesso",
+              "active": true,
+              "displayName": "Origem de Acesso"
             }
           ]
         },
@@ -692,5 +693,37 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "94f821d2eec5610a91f8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics fato_leituras"
+              }
+            },
+            "Property": "origem_acesso"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7eb776a9b8fb9020e37f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Concluidos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

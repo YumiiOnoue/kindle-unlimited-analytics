@@ -597,5 +597,23 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "63ff248654cddae0ca4a"
+  "parentGroupName": "63ff248654cddae0ca4a",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "971aaf4bb6275e3f5814",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "Ano"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
 }

@@ -23,11 +23,11 @@
                       "Entity": "Medidas"
                     }
                   },
-                  "Property": "Total Autores Lidos"
+                  "Property": "Total de Autores Lidos"
                 }
               },
               "queryRef": "Medidas.Total Autores Cadastrados",
-              "nativeQueryRef": "Total Autores Lidos"
+              "nativeQueryRef": "Total de Autores Lidos"
             }
           ]
         },
@@ -41,11 +41,11 @@
                       "Entity": "book_analytics fato_leituras"
                     }
                   },
-                  "Property": "id_livro"
+                  "Property": "data_fim"
                 }
               },
-              "queryRef": "book_analytics fato_leituras.id_livro",
-              "nativeQueryRef": "id_livro"
+              "queryRef": "book_analytics fato_leituras.data_fim",
+              "nativeQueryRef": "data_fim"
             }
           ]
         }
@@ -425,5 +425,37 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "35313e65cb347886a5b4",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Total de Autores Lidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d96d7bc51fdae00164e2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics fato_leituras"
+              }
+            },
+            "Property": "data_fim"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

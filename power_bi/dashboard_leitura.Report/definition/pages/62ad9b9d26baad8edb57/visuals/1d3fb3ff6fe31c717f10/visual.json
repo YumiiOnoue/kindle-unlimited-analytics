@@ -47,7 +47,8 @@
                 }
               },
               "queryRef": "Medidas.Livros Concluidos",
-              "nativeQueryRef": "Livros Concluidos"
+              "nativeQueryRef": "Livros Concluídos",
+              "displayName": "Livros Concluídos"
             }
           ]
         }
@@ -844,5 +845,37 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b49d4b45cf04cd4da355",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendario"
+              }
+            },
+            "Property": "NomeMes"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "fe68bf4f41eff0c8ba38",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Concluidos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

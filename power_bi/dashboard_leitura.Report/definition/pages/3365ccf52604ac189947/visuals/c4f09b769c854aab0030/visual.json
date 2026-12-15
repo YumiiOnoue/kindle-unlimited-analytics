@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "book_analytics dim_livros.autor",
-              "nativeQueryRef": "autor",
-              "active": true
+              "nativeQueryRef": "Autor",
+              "active": true,
+              "displayName": "Autor"
             }
           ]
         },
@@ -51,7 +52,8 @@
                 }
               },
               "queryRef": "CountNonNull(book_analytics fato_leituras.id_leitura)",
-              "nativeQueryRef": "Contagem de id_leitura"
+              "nativeQueryRef": "Quantidade de Leitura",
+              "displayName": "Quantidade de Leitura"
             }
           ]
         }

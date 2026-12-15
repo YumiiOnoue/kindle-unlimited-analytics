@@ -41,11 +41,11 @@
                       "Entity": "book_analytics fato_leituras"
                     }
                   },
-                  "Property": "id_livro"
+                  "Property": "data_fim"
                 }
               },
-              "queryRef": "book_analytics fato_leituras.id_livro",
-              "nativeQueryRef": "id_livro"
+              "queryRef": "book_analytics fato_leituras.data_fim",
+              "nativeQueryRef": "data_fim"
             }
           ]
         }
@@ -438,5 +438,37 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2faf7e2556e36ca4beb8",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Total de Categorias"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "63db2faa5dae15fd3959",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "book_analytics fato_leituras"
+              }
+            },
+            "Property": "data_fim"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

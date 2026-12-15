@@ -46,7 +46,8 @@
                 }
               },
               "queryRef": "medidas.Livros Concluidos",
-              "nativeQueryRef": "Livros Concluidos"
+              "nativeQueryRef": "Livros Concluídos",
+              "displayName": "Livros Concluídos"
             },
             {
               "field": {
@@ -805,6 +806,62 @@
             }
           ]
         }
+      },
+      {
+        "name": "25fa1b02686fe3200ee2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Concluidos"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a14e70663314ec3abca2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "% Descoberta Categoria"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "170956befe7db4a2c449",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Intencao Previa"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "24dbd9fec016ad6dda36",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Medidas"
+              }
+            },
+            "Property": "Livros Descoberta"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }
